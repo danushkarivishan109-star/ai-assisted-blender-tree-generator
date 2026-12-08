@@ -4,7 +4,7 @@ Procedural 3D tree generator for Blender 4.5.3 LTS using Python (bpy &amp; bmesh
 
 An experimental 3D procedural tree generator built for **Blender 4.5.3 LTS** using Python (`bpy` and `bmesh`), developed through an **AI-assisted coding workflow** (VS Code + Cline + Groq LLM API).
 
-![Procedural Tree Render](renders/tree_render.png)
+![Procedural Tree Render](realistic_tree01.png)
 
 ## 🛠️ Development Workflow & My Role
 This project explores how AI coding agents can accelerate 3D procedural asset generation and technical art pipelines:
